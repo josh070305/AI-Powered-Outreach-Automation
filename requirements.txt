@@ -1,0 +1,7 @@
+streamlit
+anthropic
+sendgrid
+requests
+pandas
+plotly
+python-dotenv
